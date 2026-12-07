@@ -7,6 +7,7 @@
     <title>Contact | Peterson</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
@@ -40,32 +41,81 @@
 
             <h2>Contact Information</h2>
 <p>
+    <i class="fa-solid fa-envelope contact-icon email-icon"></i>
     Email:
- <a href="https://mail.google.com/mail/?view=cm&to=jaredpeterson845@gmail.com"
-   target="_blank"
-   rel="noopener noreferrer">
-    jaredpeterson845@gmail.com
-</a>
+    <a href="https://mail.google.com/mail/?view=cm&to=jaredpeterson845@gmail.com"
+       target="_blank" rel="noopener noreferrer">
+        jaredpeterson845@gmail.com
+    </a>
 </p>
+
 <p>
+    <i class="fa-brands fa-whatsapp contact-icon whatsapp-icon"></i>
     WhatsApp:
     <a href="https://wa.me/254714554041"
-   target="_blank"
-   rel="noopener noreferrer">
-    Chat with me on WhatsApp
-</a>
+       target="_blank" rel="noopener noreferrer">
+        Chat with me on WhatsApp
+    </a>
 </p>
 <p>
+    <i class="fa-solid fa-phone contact-icon phone-icon"></i>
+    Phone:
+    <a href="tel:+254714554041">
+        +254 714 554 041
+    </a>
+</p>
+<p>
+    <i class="fa-brands fa-github contact-icon github-contact-icon"></i>
     GitHub:
     <a href="https://github.com/jaredpeterson845-eng"
-   target="_blank"
-   rel="noopener noreferrer">
-    Visit My GitHub Profile
-</a>
+       target="_blank" rel="noopener noreferrer">
+        Visit My GitHub Profile
+    </a>
 </p>
-            
+        <p>
+    <i class="fa-solid fa-location-dot contact-icon location-icon"></i>
+    Location:
+    <span>Kisii, Kenya</span>
+</p>    
 
         </div>
+        <div class="contact-form">
+
+    <h2>Send Me a Message</h2>
+
+    <form id="contact-form">
+
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject"
+                   placeholder="Enter message subject" required>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message"
+                      rows="6"
+                      placeholder="Write your message here..."
+                      required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</div>
 
     </main>
 <a href="#" class="back-to-top">↑ Back to Top</a>
@@ -77,5 +127,39 @@
         <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
     </div>
 </footer>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+    (function () {
+        emailjs.init({
+            publicKey: "y1QfqEuEENpMzEIAu"
+        });
+    })();
+</script>
+<script>
+    document.getElementById("contact-form").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        emailjs.sendForm(
+            "service_5fcvu48",
+            "YOUR_TEMPLATE_ID",
+            this
+        ).then(function() {
+            alert("Message sent successfully!");
+            document.getElementById("contact-form").reset();
+        }, function(error) {
+            alert("Failed to send message. Please try again.");
+            console.log(error);
+        });
+    });
+</script>
+<script>
+    
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+    });
+</script>
 </body>
 </html>

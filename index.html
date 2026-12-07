@@ -6,22 +6,26 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>peterson | Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     </head>
     <body>
         <header>
    
+<nav class="navbar">
+    <h2>peterson.</h2>
 
-    <nav>
-        <h2>peterson.</h2>
-        <ul>
-           <li><a href="index.html" class="active">Home</a></li>
-              <li><a href="about.html">About</a></li>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">
+        ☰
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
         <li><a href="skills.html">Skills</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="contact.html">Contact</a></li>
-        </ul>
-
-    </nav>
+    </ul>
+</nav>
     </header>
 
 
@@ -103,5 +107,13 @@
     </div>
 </footer>
 
+<script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+    });
+</script>
     </body>
 </html>

@@ -7,6 +7,7 @@
     <title>Skills | Peterson</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
@@ -37,34 +38,52 @@
 </p>
         <div class="skills-container">
 
-            <div class="skill-card">
-                <h2>HTML5</h2>
-                <p>Building structured web pages.</p>
-                <p>Status: Learning</p>
-            </div>
+           <div class="skill-card">
+    <i class="fa-brands fa-html5 skill-icon html-icon"></i>
+    <h2>HTML5</h2>
+    <p>Building structured web pages.</p>
+    
+</div>
 
-            <div class="skill-card">
-                <h2>CSS3</h2>
-                <p>Styling websites and creating responsive layouts.</p>
-                <p>Status: Learning</p>
-            </div>
+<div class="skill-card">
+    <i class="fa-brands fa-css3-alt skill-icon css-icon"></i>
+    <h2>CSS3</h2>
+    <p>Styling websites and creating responsive layouts.</p>
+    
+</div>
 
-            <div class="skill-card">
-                <h2>JavaScript</h2>
-                <p>Learning programming for interactive websites.</p>
-                <p>Status: Planned</p>
-            </div>
+<div class="skill-card">
+    <i class="fa-brands fa-js skill-icon js-icon"></i>
+    <h2>JavaScript</h2>
+    <p>Learning programming for interactive websites.</p>
+    
+</div>
 
-            <div class="skill-card">
-                <h2>Python</h2>
-                <p>Developing programming and problem-solving skills.</p>
-                <p>Status: Learning</p>
-            </div>
+<div class="skill-card">
+    <i class="fa-brands fa-python skill-icon python-icon"></i>
+    <h2>Python</h2>
+    <p>Developing programming and problem-solving skills.</p>
+    
+</div>
 
-            <div class="skill-card">
+<div class="skill-card">
+    <i class="fa-solid fa-code skill-icon c-icon"></i>
     <h2>C Programming</h2>
     <p>Learning programming fundamentals, problem-solving, functions, arrays and memory concepts.</p>
-    <p>Status: Completed</p>
+
+</div>
+<div class="skill-card">
+    <i class="fa-brands fa-git-alt skill-icon git-icon"></i>
+    <h2>Git</h2>
+    <p>Managing code versions and tracking project changes.</p>
+    
+</div>
+
+<div class="skill-card">
+    <i class="fa-brands fa-github skill-icon github-icon"></i>
+    <h2>GitHub</h2>
+    <p>Hosting projects and collaborating with developers.</p>
+    
 </div>
         </div>
 
@@ -80,5 +99,13 @@
         <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
     </div>
 </footer>
+<script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+    });
+</script>
 </body>
 </html>
