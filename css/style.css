@@ -673,10 +673,16 @@ nav ul li a.active {
 }
 
 /* Mobile navigation */
-@media screen and (max-width: 768px) {
-    .menu-toggle {
-        display: block;
-    }
+.menu-toggle {
+    display: block !important;
+    color: #ffffff !important;
+    font-size: 32px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    z-index: 1001;
+}
 
     .nav-links {
         display: none;
