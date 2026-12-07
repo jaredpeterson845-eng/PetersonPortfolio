@@ -115,5 +115,44 @@
         navLinks.classList.toggle("active");
     });
 </script>
-    </body>
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const profile = document.querySelector(".hero img");
+    if (!profile) return;
+
+    const viewer = document.createElement("div");
+    viewer.className = "profile-viewer";
+
+    const enlarged = document.createElement("img");
+    enlarged.src = profile.src;
+    enlarged.alt = profile.alt;
+
+    const close = document.createElement("button");
+    close.innerHTML = "&times;";
+    close.setAttribute("aria-label", "Close image viewer");
+
+    viewer.appendChild(enlarged);
+    viewer.appendChild(close);
+    document.body.appendChild(viewer);
+
+    function closeViewer() {
+        viewer.classList.remove("active");
+    }
+
+    profile.addEventListener("click", function () {
+        viewer.classList.add("active");
+    });
+
+    close.addEventListener("click", closeViewer);
+
+    viewer.addEventListener("click", function (event) {
+        if (event.target === viewer) closeViewer();
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeViewer();
+    });
+});
+</script>
+</body>
 </html>
