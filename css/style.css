@@ -583,21 +583,33 @@ nav ul li a.active {
 }
 
 .back-to-top {
-    display: block;
-    width: fit-content;
+    display: flex;
+    width: 48px;
+    height: 48px;
     margin: 30px auto;
-    padding: 12px 20px;
+    align-items: center;
+    justify-content: center;
     background-color: #1e293b;
-    color: #38bdf8;
-    text-decoration: none;
     border: 1px solid #38bdf8;
     border-radius: 8px;
+    cursor: pointer;
     transition: 0.3s;
+}
+
+.up-arrow {
+    width: 12px;
+    height: 12px;
+    border-top: 3px solid #38bdf8;
+    border-left: 3px solid #38bdf8;
+    transform: rotate(45deg) translate(3px, 3px);
 }
 
 .back-to-top:hover {
     background-color: #38bdf8;
-    color: #0f172a;
+}
+
+.back-to-top:hover .up-arrow {
+    border-color: #0f172a;
 }
 .about-intro {
     font-size: 1.2rem;
